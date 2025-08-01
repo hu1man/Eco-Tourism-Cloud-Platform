@@ -1,0 +1,102 @@
+<!--
+  ETCP Booking Page (v3, improved form & footer)
+  - Redesigned booking form for better structure and clarity
+  - Modern, structured footer
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Experience - ETCP</title>
+  <link rel="stylesheet" href="assets/style.css" />
+  <link rel="icon" href="https://img.icons8.com/ios-filled/50/3b7a57/leaf.png" />
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <a href="index.html" class="logo">ETCP</a>
+      <nav aria-label="Main Navigation">
+        <ul>
+          <li><a href="index.html"><span class="nav-icon">🏠</span>Home</a></li>
+          <li><a href="discover.html"><span class="nav-icon">🔍</span>Discover</a></li>
+          <li><a href="planner.html"><span class="nav-icon">🗺️</span>My Planner</a></li>
+          <li><a href="#"><span class="nav-icon">🔑</span>Login</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <!-- Redesigned Booking Form -->
+    <form class="booking-form" aria-label="Booking Form" id="bookingForm">
+      <div class="progress-label" id="progressLabel">Step 1 of 2</div>
+      <div class="progress-bar"><div class="progress-bar-inner" id="progressBar" style="width: 50%"></div></div>
+      <div class="form-section" id="step1">
+        <fieldset class="form-fieldset">
+          <legend>Personal Information</legend>
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Your Name" required />
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="you@email.com" required />
+          <label for="dates">Travel Dates</label>
+          <input type="text" id="dates" name="dates" placeholder="e.g. 2025-08-10 to 2025-08-15" required />
+          <label for="people">Number of People</label>
+          <input type="number" id="people" name="people" min="1" max="20" value="1" required />
+        </fieldset>
+        <div class="form-buttons">
+          <button type="button" id="nextBtn">Next</button>
+        </div>
+      </div>
+      <div class="form-section" id="step2" style="display:none;">
+        <fieldset class="form-fieldset">
+          <legend>Payment</legend>
+          <label for="payment">Payment Info</label>
+          <input type="text" id="payment" name="payment" placeholder="(Payment placeholder)" disabled />
+        </fieldset>
+        <div class="form-buttons">
+          <button type="button" id="backBtn">Back</button>
+          <button type="submit">Book Now</button>
+        </div>
+        <div class="eco-impact">This trip offsets <strong>42 kg CO<sub>2</sub></strong></div>
+      </div>
+    </form>
+  </main>
+  <footer>
+    <div class="footer-container">
+      <div class="footer-logo">ETCP</div>
+      <nav class="footer-nav" aria-label="Footer Navigation">
+        <a href="index.html"><span class="nav-icon">🏠</span>Home</a>
+        <a href="discover.html"><span class="nav-icon">🔍</span>Discover</a>
+        <a href="planner.html"><span class="nav-icon">🗺️</span>My Planner</a>
+        <a href="#"><span class="nav-icon">🔑</span>Login</a>
+      </nav>
+      <div class="footer-copy">&copy; 2025 ETCP. All rights reserved.</div>
+    </div>
+  </footer>
+  <script>
+    // Booking form step logic (v2/v3)
+    const step1 = document.getElementById('step1');
+    const step2 = document.getElementById('step2');
+    const nextBtn = document.getElementById('nextBtn');
+    const backBtn = document.getElementById('backBtn');
+    const progressBar = document.getElementById('progressBar');
+    const progressLabel = document.getElementById('progressLabel');
+    nextBtn.onclick = () => {
+      step1.style.display = 'none';
+      step2.style.display = 'block';
+      progressBar.style.width = '100%';
+      progressLabel.textContent = 'Step 2 of 2';
+    };
+    backBtn.onclick = () => {
+      step2.style.display = 'none';
+      step1.style.display = 'block';
+      progressBar.style.width = '50%';
+      progressLabel.textContent = 'Step 1 of 2';
+    };
+    document.getElementById('bookingForm').onsubmit = e => {
+      e.preventDefault();
+      alert('Thank you for booking with ETCP!');
+    };
+  </script>
+</body>
+</html>

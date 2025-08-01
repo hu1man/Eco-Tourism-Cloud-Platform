@@ -1,0 +1,106 @@
+<!--
+  ETCP Discovery Hub (v3)
+  - Sticky nav, nav icons, improved nav usability
+  - Responsive, semantic HTML5
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Discover - ETCP</title>
+  <link rel="stylesheet" href="assets/style.css" />
+  <link rel="icon" href="https://img.icons8.com/ios-filled/50/3b7a57/leaf.png" />
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <a href="index.html" class="logo">ETCP</a>
+      <nav aria-label="Main Navigation">
+        <ul>
+          <li><a href="index.html"><span class="nav-icon">🏠</span>Home</a></li>
+          <li><a href="discover.html" aria-current="page"><span class="nav-icon">🔍</span>Discover</a></li>
+          <li><a href="planner.html"><span class="nav-icon">🗺️</span>My Planner</a></li>
+          <li><a href="#"><span class="nav-icon">🔑</span>Login</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="filters" aria-label="Filter Experiences">
+      <div class="filter-group">
+        <label for="location">Location</label>
+        <select id="location">
+          <option value="">All</option>
+          <option value="mountain">Mountains</option>
+          <option value="forest">Forest</option>
+          <option value="coast">Coast</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="activity">Activity</label>
+        <select id="activity">
+          <option value="">All</option>
+          <option value="hiking">Hiking</option>
+          <option value="kayaking">Kayaking</option>
+          <option value="wildlife">Wildlife</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="sustainability">Sustainability</label>
+        <select id="sustainability">
+          <option value="">All</option>
+          <option value="5">★★★★★</option>
+          <option value="4">★★★★</option>
+          <option value="3">★★★</option>
+        </select>
+      </div>
+      <div class="filter-icons" aria-label="Quick Filter Icons">
+        <div class="filter-icon" title="Hiking" tabindex="0">🥾</div>
+        <div class="filter-icon" title="Kayaking" tabindex="0">🛶</div>
+        <div class="filter-icon" title="Wildlife" tabindex="0">🦋</div>
+      </div>
+    </section>
+    <section class="experiences-grid" aria-label="Experiences List">
+      <!-- Example Experience Card -->
+      <div class="experience-card" tabindex="0" aria-label="Rainforest Trek">
+        <img src="https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=600&q=80" alt="Rainforest Trek" />
+        <div class="card-content">
+          <div class="card-title">Rainforest Trek</div>
+          <div class="card-rating">★★★★★</div>
+          <div class="card-desc">Guided trek through pristine rainforest with local experts.</div>
+          <div class="card-link"><a href="details.html">View Details</a></div>
+        </div>
+      </div>
+      <div class="experience-card" tabindex="0" aria-label="Coastal Kayaking">
+        <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=600&q=80" alt="Coastal Kayaking" />
+        <div class="card-content">
+          <div class="card-title">Coastal Kayaking</div>
+          <div class="card-rating">★★★★</div>
+          <div class="card-desc">Explore marine life and hidden coves by kayak.</div>
+          <div class="card-link"><a href="details.html">View Details</a></div>
+        </div>
+      </div>
+      <div class="experience-card" tabindex="0" aria-label="Mountain Wildlife Tour">
+        <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=600&q=80" alt="Mountain Wildlife Tour" />
+        <div class="card-content">
+          <div class="card-title">Mountain Wildlife Tour</div>
+          <div class="card-rating">★★★★★</div>
+          <div class="card-desc">See rare animals in their natural mountain habitat.</div>
+          <div class="card-link"><a href="details.html">View Details</a></div>
+        </div>
+      </div>
+      <!-- Add more cards as needed -->
+    </section>
+  </main>
+  <footer>
+    <nav aria-label="Footer Navigation">
+      <a href="index.html"><span class="nav-icon">🏠</span>Home</a>|
+      <a href="discover.html"><span class="nav-icon">🔍</span>Discover</a>|
+      <a href="planner.html"><span class="nav-icon">🗺️</span>My Planner</a>
+    </nav>
+    <div style="margin-top:0.5rem; font-size:0.95rem;">&copy; 2025 ETCP. All rights reserved.</div>
+  </footer>
+  <script src="assets/discover.js"></script>
+</body>
+</html>

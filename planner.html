@@ -1,0 +1,60 @@
+<!--
+  ETCP Eco-Journey Planner (v3)
+  - List of booked experiences, map placeholder
+  - Educational tips section (v3)
+  - Sticky nav, nav icons
+  - Responsive, semantic HTML5
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Planner - ETCP</title>
+  <link rel="stylesheet" href="assets/style.css" />
+  <link rel="icon" href="https://img.icons8.com/ios-filled/50/3b7a57/leaf.png" />
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <a href="index.html" class="logo">ETCP</a>
+      <nav aria-label="Main Navigation">
+        <ul>
+          <li><a href="index.html"><span class="nav-icon">🏠</span>Home</a></li>
+          <li><a href="discover.html"><span class="nav-icon">🔍</span>Discover</a></li>
+          <li><a href="planner.html" aria-current="page"><span class="nav-icon">🗺️</span>My Planner</a></li>
+          <li><a href="#"><span class="nav-icon">🔑</span>Login</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="planner-container" aria-label="Eco-Journey Planner">
+      <h2 style="color:var(--green);margin-bottom:1.2rem;">My Eco-Journey</h2>
+      <ul class="planner-list">
+        <li>
+          <span><strong>Rainforest Trek</strong> <span style="color:var(--green);">(2025-08-11)</span> - Amazon</span>
+          <span>🌱</span>
+        </li>
+        <li>
+          <span><strong>Coastal Kayaking</strong> <span style="color:var(--green);">(2025-09-02)</span> - Pacific Coast</span>
+          <span>🛶</span>
+        </li>
+      </ul>
+      <div id="map" aria-label="Map Placeholder">Interactive Map Coming Soon</div>
+      <div class="planner-tips" aria-label="Eco Tips">
+        <div><span class="tip-icon">🌱</span>Did you know? Your eco-pass helps plant trees in local communities.</div>
+        <div><span class="tip-icon">🐾</span>Every journey supports wildlife conservation efforts.</div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <nav aria-label="Footer Navigation">
+      <a href="index.html"><span class="nav-icon">🏠</span>Home</a>|
+      <a href="discover.html"><span class="nav-icon">🔍</span>Discover</a>|
+      <a href="planner.html"><span class="nav-icon">🗺️</span>My Planner</a>
+    </nav>
+    <div style="margin-top:0.5rem; font-size:0.95rem;">&copy; 2025 ETCP. All rights reserved.</div>
+  </footer>
+</body>
+</html>
